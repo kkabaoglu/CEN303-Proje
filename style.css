@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+}
+
+.iskelet {
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "footer";
+}
+
+.header {
+    grid-area: header;
+    background-color: blueviolet;
+    padding: 1rem 2rem;
+}
+
+.nav {
+    grid-area: nav;
+    background-color: brown;
+    padding: 1rem 2rem;
+}
+
+.main {
+    grid-area: main;
+    background-color: cadetblue;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: darkblue;
+    padding: 1rem 2rem;
+}
+
+.aside {
+    background-color: aqua;
+}
+
+.article {
+    background-color: blue;
+}
