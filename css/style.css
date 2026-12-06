@@ -26,25 +26,25 @@
 }
 
 body.dark-mode {
-    --bg: #121212;
-    /* Karanlık mod genel arka plan */
-    --surface: #1e1e1e;
-    /* Karanlık mod kart ve nav arka planı */
-    --surface-alt: #2a2a2a;
+    --bg: #09090b;
+    /* Karanlık mod derin siyah arka plan */
+    --surface: #111114;
+    /* Karanlık mod kart, nav ve aside arka planı */
+    --surface-alt: #1c1c21;
     /* Karanlık mod ikincil alan ve hover arka planı */
-    --text: #f5f5f5;
+    --text: #fafafa;
     /* Karanlık mod ana yazı rengi */
-    --text-muted: #a3a3a3;
+    --text-muted: #a1a1aa;
     /* Karanlık mod ikincil yazı rengi */
-    --primary: #d4d4d4;
+    --primary: #f4f4f5;
     /* Karanlık mod ana vurgu rengi */
     --primary-hover: #ffffff;
     /* Karanlık mod ana buton hover rengi */
-    --border: #333333;
-    /* Karanlık mod çizgi/kenarlık rengi */
-    --header-bg: #181818;
+    --border: #27272a;
+    /* Karanlık mod keskin ayırıcı çizgi rengi */
+    --header-bg: #0d0d10;
     /* Karanlık mod header ve footer arka planı */
-    --header-text: #f5f5f5;
+    --header-text: #fafafa;
     /* Karanlık mod header ve footer yazı rengi */
 }
 
@@ -69,6 +69,10 @@ body.dark-mode {
     height: 50px;
     width: auto;
     border-radius: 6px;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -109,6 +113,12 @@ body {
     background-color: var(--surface);
     border-bottom: 1px solid var(--border);
     padding: 0.65rem 1rem;
+}
+
+.nav-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
 .nav-links {
@@ -162,8 +172,12 @@ body {
 }
 
 .main {
+    position: relative;
+    overflow-x: hidden;
     grid-area: main;
     background-color: var(--bg);
+    display: grid;
+    grid-template-columns: 1fr;
 }
 
 .footer {
@@ -175,12 +189,138 @@ body {
 }
 
 .aside {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 260px;
+    z-index: 100;
     background-color: var(--surface);
-    border: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    padding: 1.25rem 1rem;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.25s ease, visibility 0.25s ease;
 }
 
-.article {
+.aside.is-open {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+.aside-backdrop {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+    z-index: 90;
+}
+
+.aside-backdrop.is-open {
+    display: block;
+}
+
+.aside h2 {
+    font-size: 1.05rem;
+    margin-bottom: 0.75rem;
+}
+
+.aside-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.aside-list a {
+    color: var(--text-muted);
+    text-decoration: none;
+    display: block;
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.aside-list a:hover,
+.aside-list a:focus-visible {
     background-color: var(--surface-alt);
+    color: var(--text);
+    outline: none;
+}
+
+.section {
+    background-color: var(--bg);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    transition: margin-left 0.25s ease;
+}
+
+.content-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+}
+
+.content-box p {
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.info-list {
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--surface);
+    text-decoration: none;
+    padding: 0.6rem 1.15rem;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background-color: var(--primary-hover);
+    outline: none;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: 100%;
+}
+
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-meta {
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 600;
 }
 
 @media (min-width: 768px) {
@@ -198,5 +338,23 @@ body {
         flex-direction: row;
         gap: 1.5rem;
         width: auto;
+    }
+
+    .main.aside-open .section {
+        margin-left: 260px;
+    }
+
+    .aside-backdrop.is-open {
+        display: none;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
     }
 }

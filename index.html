@@ -18,20 +18,65 @@
             <button id="theme-toggle" class="icon-btn" type="button" aria-label="Tema değiştir">☀️</button>
         </header>
         <nav class="nav">
-            <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Menüyü aç/kapat">☰</button>
+            <div class="nav-controls">
+                <button id="aside-toggle" class="icon-btn" type="button" aria-label="Yan paneli aç/kapat">◧</button>
+                <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Menüyü aç/kapat">☰</button>
+            </div>
             <div id="nav-links" class="nav-links">
                 <a href="index.html" class="nav-link active">Ana Sayfa</a>
                 <a href="incelemeler.html" class="nav-link">İncelemeler</a>
                 <a href="iletisim.html" class="nav-link">İletişim</a>
             </div>
         </nav>
-        <main class="main">
-            <aside class="aside">
-                asd
+        <main id="main-layout" class="main">
+            <div id="aside-backdrop" class="aside-backdrop"></div>
+            <aside id="aside-panel" class="aside">
+                <h2>Bu Sayfada</h2>
+                <ul class="aside-list">
+                    <li><a href="#tanitim">Tekno Çark Nedir?</a></li>
+                    <li><a href="#nasil-puanliyorum">Nasıl Puanlıyorum?</a></li>
+                    <li><a href="#one-cikanlar">Öne Çıkan İncelemeler</a></li>
+                </ul>
             </aside>
-            <article class="article">
-                asd
-            </article>
+            <section class="section">
+                <section id="tanitim" class="content-box">
+                    <h1>Tekno Çark Nedir?</h1>
+                    <p>Günlük hayatta kullandığım kulaklık, klavye, mouse ve monitör gibi teknoloji ürünlerini tarafsız
+                        şekilde inceleyip artılarını ve eksilerini paylaştığım kişisel inceleme rehberidir.</p>
+
+                    <h2 id="nasil-puanliyorum">Nasıl Puanlıyorum?</h2>
+                    <p>Her ürünü en az birkaç hafta aktif olarak kullandıktan sonra şu üç ölçüte göre 5 üzerinden
+                        puanlıyorum:</p>
+                    <ul class="info-list">
+                        <li><strong>Malzeme &amp; Ergonomi:</strong> Uzun süreli kullanımda sunduğu konfor ve
+                            dayanıklılık.</li>
+                        <li><strong>Performans:</strong> Ses, gecikme, pil ömrü veya ekran kalitesi gibi temel
+                            özellikler.</li>
+                        <li><strong>Fiyat / Performans:</strong> Ödenen ücrete göre sunduğu gerçek değer.</li>
+                    </ul>
+                </section>
+
+                <section id="one-cikanlar" class="content-box">
+                    <h2>Öne Çıkan İncelemeler</h2>
+                    <div id="featured-grid" class="card-grid">
+                        <article class="card">
+                            <h3>Örnek Ürün 1</h3>
+                            <p class="card-meta">Kategori · ★ -.-</p>
+                            <p>Öne çıkan inceleme yer tutucusu.</p>
+                        </article>
+                        <article class="card">
+                            <h3>Örnek Ürün 2</h3>
+                            <p class="card-meta">Kategori · ★ -.-</p>
+                            <p>Öne çıkan inceleme yer tutucusu.</p>
+                        </article>
+                        <article class="card">
+                            <h3>Örnek Ürün 3</h3>
+                            <p class="card-meta">Kategori · ★ -.-</p>
+                            <p>Öne çıkan inceleme yer tutucusu.</p>
+                        </article>
+                    </div>
+                </section>
+            </section>
         </main>
         <footer class="footer">
             asd

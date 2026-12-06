@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "Sennheiser CX 80S Kulak İçi Kulaklık",
+    "category": "Kulaklık",
+    "rating": 4.4,
+    "price": "1.999 TL",
+    "date": "2026-12-06",
+    "image": "img/cx80s.jpeg",
+    "summary": "Dengeli ve net ses karakteriyle günlük müzik dinleme ve görüşmeler için hafif bir kablolu kulaklık.",
+    "pros": [
+      "Temiz ve dengeli Sennheiser ses profili",
+      "Çok hafif ve kulağa rahat oturan yapı",
+      "Kablo üzerindeki mikrofon ve kumanda tuşu",
+      "Metal nozzle",
+      "L tipli jak girişi"
+    ],
+    "cons": [
+      "3.5mm jak girişi gerektirdiği için yeni telefonlarda dönüştürücü ister",
+      "Kablo biraz ince yapılı",
+      "Kablo iki parçalı yapıştırılmış zamanla açılabiliyor"
+    ],
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Xbox Wireless Controller (9. Nesil Oyun Kolu)",
+    "category": "Aksesuar",
+    "rating": 4.7,
+    "price": "3.479 TL",
+    "date": "2026-12-06",
+    "image": "img/xboxcontroller.jpeg",
+    "summary": "Windows ve Xbox ile tam uyumlu çalışan, ergonomik tutuşu ve dokulu tetik tuşlarıyla PC oyuncuları için çok rahat bir kontrolcü.",
+    "pros": [
+      "Ele çok iyi oturan ergonomi ve kaymaz dokulu yüzey",
+      "Windows 10/11 ile ek sürücü gerektirmeden anında uyum",
+      "Bluetooth ve USB-C ile esnek bağlantı",
+      "Tetik tuşlarında titreşim özelliği",
+      "Plastiği kaliteli"
+    ],
+    "cons": [
+      "Dahili şarjlı batarya yerine kalem pil (AA) ile geliyor",
+      "Kutu içinden USB-C kablo çıkmıyor",
+      "Hall effect joysticklere sahip değil",
+      "Sunduğu özelliklere göre pahalı"
+    ],
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Razer DeathAdder Essential Mouse",
+    "category": "Klavye & Mouse",
+    "rating": 4.3,
+    "price": "1.119 TL",
+    "date": "2026-12-06",
+    "image": "img/razerdeathadder.jpeg",
+    "summary": "Bütçe dostu fiyatıyla büyük el ergonomisi sunan, günlük kullanım ve oyunlar için sade bir kablolu mouse.",
+    "pros": [
+      "Büyük ve orta boy ellere çok rahat oturan klasik ergonomi",
+      "Fiyat/performans açısından ulaşılabilir olması",
+      "Yanlarda 2 adet programlanabilir makro tuşu"
+    ],
+    "cons": [
+      "Tek renk (yeşil veya beyaz) aydınlatma, RGB yok",
+      "Örgüsüz düz kablo ve görece ağır gövde"
+    ],
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "UGREEN 2.5\" SATA USB 3.0 Hard Disk Kutusu",
+    "category": "Aksesuar",
+    "rating": 4.7,
+    "price": "775 TL",
+    "date": "2026-12-06",
+    "image": "img/ugreensatausb.jpeg",
+    "summary": "Eski 2.5 inç SSD veya HDD diskleri vidasız şekilde takıp hızlı USB 3.0 harici diske dönüştüren pratik bir kutu.",
+    "pros": [
+      "Çok kolay montaj",
+      "USB 3.0 ile yüksek aktarım hızı",
+      "Kutusundan bağlantı kablosunun çıkması",
+      "Diskleri tutan yumuşak pedler"
+    ],
+    "cons": [
+      "Plastik gövde üzerinde parmak izi kalabiliyor",
+      "Yalnızca 2.5 inç SATA disklerle uyumlu"
+    ],
+    "featured": false
+  }
+]
