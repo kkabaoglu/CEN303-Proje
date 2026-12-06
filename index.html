@@ -58,23 +58,8 @@
 
                 <section id="one-cikanlar" class="content-box">
                     <h2>Öne Çıkan İncelemeler</h2>
-                    <div id="featured-grid" class="card-grid">
-                        <article class="card">
-                            <h3>Örnek Ürün 1</h3>
-                            <p class="card-meta">Kategori · ★ -.-</p>
-                            <p>Öne çıkan inceleme yer tutucusu.</p>
-                        </article>
-                        <article class="card">
-                            <h3>Örnek Ürün 2</h3>
-                            <p class="card-meta">Kategori · ★ -.-</p>
-                            <p>Öne çıkan inceleme yer tutucusu.</p>
-                        </article>
-                        <article class="card">
-                            <h3>Örnek Ürün 3</h3>
-                            <p class="card-meta">Kategori · ★ -.-</p>
-                            <p>Öne çıkan inceleme yer tutucusu.</p>
-                        </article>
-                    </div>
+                    <p id="featured-status" class="status-message">İncelemeler yükleniyor...</p>
+                    <div id="featured-grid" class="card-grid"></div>
                 </section>
             </section>
         </main>
@@ -82,6 +67,29 @@
             asd
         </footer>
     </div>
+
+    <div id="review-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title"></h2>
+                <button id="modal-close" class="icon-btn" type="button" aria-label="Pencereyi kapat">✕</button>
+            </div>
+            <img id="modal-img" class="modal-img" src="" alt="">
+            <p id="modal-meta" class="card-meta"></p>
+            <p id="modal-summary" class="modal-summary"></p>
+            <div class="modal-lists">
+                <div>
+                    <h3>Artılar</h3>
+                    <ul id="modal-pros" class="pros-list"></ul>
+                </div>
+                <div>
+                    <h3>Eksiler</h3>
+                    <ul id="modal-cons" class="cons-list"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="js/app.js" defer></script>
 </body>
 
