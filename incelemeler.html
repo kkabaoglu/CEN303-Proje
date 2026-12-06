@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tekno Çark - Ana Sayfa</title>
+    <title>Tekno Çark - İncelemeler</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -17,6 +17,7 @@
             </a>
             <button id="theme-toggle" class="icon-btn" type="button" aria-label="Tema değiştir">☀️</button>
         </header>
+
         <nav class="nav">
             <div class="nav-controls">
                 <button id="aside-toggle" class="icon-btn" type="button" aria-label="Yan paneli aç/kapat">◧</button>
@@ -28,12 +29,52 @@
                 <a href="iletisim.html" class="nav-link">İletişim</a>
             </div>
         </nav>
+
         <main id="main-layout" class="main">
+            <div id="aside-backdrop" class="aside-backdrop"></div>
+            <aside id="aside-panel" class="aside">
+                <h2>Kategoriler</h2>
+                <div id="category-filters" class="filter-group"></div>
+            </aside>
+
+            <section class="section">
+                <div class="toolbar">
+                    <h1>Tüm İncelemeler</h1>
+                    <input id="search-input" class="search-input" type="search" placeholder="Ürün veya özellik ara..." aria-label="Ürün ara">
+                </div>
+
+                <p id="reviews-status" class="status-message">İncelemeler yükleniyor...</p>
+                <div id="reviews-grid" class="card-grid"></div>
+            </section>
         </main>
+
         <footer class="footer">
-            asd
+            <p>&copy; 2026 Tekno Çark · CEN303 Final Projesi</p>
         </footer>
     </div>
+
+    <div id="review-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title"></h2>
+                <button id="modal-close" class="icon-btn" type="button" aria-label="Pencereyi kapat">✕</button>
+            </div>
+            <img id="modal-img" class="modal-img" src="" alt="">
+            <p id="modal-meta" class="card-meta"></p>
+            <p id="modal-summary" class="modal-summary"></p>
+            <div class="modal-lists">
+                <div>
+                    <h3>Artılar</h3>
+                    <ul id="modal-pros" class="pros-list"></ul>
+                </div>
+                <div>
+                    <h3>Eksiler</h3>
+                    <ul id="modal-cons" class="cons-list"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="js/app.js" defer></script>
 </body>
 

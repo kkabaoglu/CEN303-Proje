@@ -188,4 +188,101 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     loadFeaturedReviews();
+
+    // Tüm incelemeler sayfası (incelemeler.html)
+    const reviewsGrid = document.getElementById("reviews-grid");
+    const reviewsStatus = document.getElementById("reviews-status");
+    const searchInput = document.getElementById("search-input");
+    const categoryFilters = document.getElementById("category-filters");
+
+    const loadAllReviews = async () => {
+        if (!reviewsGrid || !reviewsStatus) return;
+
+        let allReviews = [];
+        let activeCategory = "Hepsi";
+
+        const renderFilteredReviews = () => {
+            const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
+            const favorites = getFavorites();
+
+            const filtered = allReviews.filter((item) => {
+                const matchesCategory =
+                    activeCategory === "Hepsi" ||
+                    (activeCategory === "Kaydettiklerim"
+                        ? favorites.includes(item.id)
+                        : item.category === activeCategory);
+
+                const matchesQuery =
+                    !query ||
+                    item.title.toLowerCase().includes(query) ||
+                    item.category.toLowerCase().includes(query) ||
+                    item.summary.toLowerCase().includes(query);
+
+                return matchesCategory && matchesQuery;
+            });
+
+            reviewsGrid.textContent = "";
+
+            if (filtered.length === 0) {
+                reviewsStatus.textContent = "Seçilen filtreye uygun inceleme bulunamadı.";
+                return;
+            }
+
+            reviewsStatus.textContent = `${filtered.length} inceleme listeleniyor.`;
+            filtered.forEach((item) => {
+                reviewsGrid.appendChild(createReviewCard(item));
+            });
+        };
+
+        const renderCategoryButtons = () => {
+            if (!categoryFilters) return;
+            categoryFilters.textContent = "";
+
+            const uniqueCategories = [...new Set(allReviews.map((item) => item.category))];
+            const categories = ["Hepsi", ...uniqueCategories, "Kaydettiklerim"];
+
+            categories.forEach((cat) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = cat === activeCategory ? "filter-btn active" : "filter-btn";
+                btn.dataset.category = cat;
+                btn.textContent = cat === "Kaydettiklerim" ? "★ Kaydettiklerim" : cat;
+                categoryFilters.appendChild(btn);
+            });
+        };
+
+        try {
+            reviewsStatus.textContent = "İncelemeler yükleniyor...";
+            const response = await fetch("data.json");
+            if (!response.ok) {
+                throw new Error("Veri yüklenemedi.");
+            }
+            allReviews = await response.json();
+            renderCategoryButtons();
+            renderFilteredReviews();
+        } catch (error) {
+            reviewsStatus.textContent = "İncelemeler yüklenirken bir hata oluştu. (Live Server ile açtığınızdan emin olun.)";
+            return;
+        }
+
+        if (searchInput) {
+            searchInput.addEventListener("input", renderFilteredReviews);
+        }
+
+        if (categoryFilters) {
+            categoryFilters.addEventListener("click", (e) => {
+                const btn = e.target.closest(".filter-btn");
+                if (!btn) return;
+
+                categoryFilters.querySelectorAll(".filter-btn").forEach((b) => {
+                    b.classList.remove("active");
+                });
+                btn.classList.add("active");
+                activeCategory = btn.dataset.category;
+                renderFilteredReviews();
+            });
+        }
+    };
+
+    loadAllReviews();
 });
