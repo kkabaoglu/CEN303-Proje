@@ -1,8 +1,80 @@
+:root {
+    --bg: #f5f5f5;
+    /* Sayfanın genel arka plan rengi */
+    --surface: #ffffff;
+    /* Kartlar, nav ve aside kutularının arka planı */
+    --surface-alt: #ebebeb;
+    /* İkincil alanlar ve buton hover arka planı */
+    --text: #171717;
+    /* Ana yazı rengi */
+    --text-muted: #525252;
+    /* İkincil/soluk yazı ve pasif menü link rengi */
+    --primary: #404040;
+    /* Ana vurgu rengi (aktif menü, ana butonlar) */
+    --primary-hover: #262626;
+    /* Ana butonların üzerine gelinceki rengi */
+    --border: #d4d4d4;
+    /* Kutu ve bölüm ayırıcı çizgi rengi */
+    --header-bg: #ffffff;
+    /* Header ve footer arka plan rengi */
+    --header-text: #171717;
+    /* Header ve footer yazı rengi */
+    --danger: #dc2626;
+    /* Form hata mesajları rengi */
+    --success: #16a34a;
+    /* Form başarı mesajı rengi */
+}
+
+body.dark-mode {
+    --bg: #121212;
+    /* Karanlık mod genel arka plan */
+    --surface: #1e1e1e;
+    /* Karanlık mod kart ve nav arka planı */
+    --surface-alt: #2a2a2a;
+    /* Karanlık mod ikincil alan ve hover arka planı */
+    --text: #f5f5f5;
+    /* Karanlık mod ana yazı rengi */
+    --text-muted: #a3a3a3;
+    /* Karanlık mod ikincil yazı rengi */
+    --primary: #d4d4d4;
+    /* Karanlık mod ana vurgu rengi */
+    --primary-hover: #ffffff;
+    /* Karanlık mod ana buton hover rengi */
+    --border: #333333;
+    /* Karanlık mod çizgi/kenarlık rengi */
+    --header-bg: #181818;
+    /* Karanlık mod header ve footer arka planı */
+    --header-text: #f5f5f5;
+    /* Karanlık mod header ve footer yazı rengi */
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
     font-family: system-ui, sans-serif;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--header-text);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+    border-radius: 6px;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .iskelet {
@@ -22,34 +94,109 @@
     justify-content: space-between;
     align-items: center;
     grid-area: header;
-    background-color: blueviolet;
-    padding: 1rem 2rem;
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    border-bottom: 1px solid var(--border);
+    padding: 0.5rem 1rem;
 }
 
 .nav {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
     grid-area: nav;
-    background-color: brown;
-    padding: 1rem 2rem;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 0.65rem 1rem;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.nav-links.is-open {
+    display: flex;
+}
+
+.nav-link {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.45rem 0.9rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+    background-color: var(--surface-alt);
+    color: var(--text);
+    outline: none;
+}
+
+.nav-link.active {
+    background-color: var(--primary);
+    color: var(--surface);
+}
+
+.icon-btn {
+    background-color: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 0.4rem 0.75rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    filter: grayscale(100%);
+    transition: background-color 0.2s ease;
+}
+
+.icon-btn:hover,
+.icon-btn:focus-visible {
+    background-color: var(--surface-alt);
+    outline: none;
 }
 
 .main {
     grid-area: main;
-    background-color: cadetblue;
+    background-color: var(--bg);
 }
 
 .footer {
     grid-area: footer;
-    background-color: darkblue;
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    border-top: 1px solid var(--border);
     padding: 1rem 2rem;
 }
 
 .aside {
-    background-color: aqua;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
 }
 
 .article {
-    background-color: blue;
+    background-color: var(--surface-alt);
+}
+
+@media (min-width: 768px) {
+    .menu-btn {
+        display: none;
+    }
+
+    .nav {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+        width: auto;
+    }
 }
