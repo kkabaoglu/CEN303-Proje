@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tekno Çark - Ana Sayfa</title>
+    <title>Deneyim Log - Ana Sayfa</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -12,8 +12,8 @@
     <div class="iskelet">
         <header class="header">
             <a href="index.html" class="logo">
-                <img id="site-logo" src="img/logo.png" alt="Tekno Çark logosu" class="logo-img">
-                <span>Tekno Çark</span>
+                <img id="site-logo" src="img/logo.png" alt="Deneyim Log logosu" class="logo-img">
+                <span>Deneyim Log</span>
             </a>
             <button id="theme-toggle" class="icon-btn" type="button" aria-label="Tema değiştir">☀️</button>
         </header>
@@ -33,16 +33,22 @@
             <aside id="aside-panel" class="aside">
                 <h2>Bu Sayfada</h2>
                 <ul class="aside-list">
-                    <li><a href="#tanitim">Tekno Çark Nedir?</a></li>
+                    <li><a href="#tanitim">Deneyim Log Nedir?</a></li>
                     <li><a href="#nasil-puanliyorum">Nasıl Puanlıyorum?</a></li>
+                    <li><a href="#inceleme-yapisi">İnceleme Yapısı</a></li>
                     <li><a href="#one-cikanlar">Öne Çıkan İncelemeler</a></li>
                 </ul>
             </aside>
             <section class="section">
                 <section id="tanitim" class="content-box">
-                    <h1>Tekno Çark Nedir?</h1>
-                    <p>Günlük hayatta kullandığım kulaklık, klavye, mouse ve monitör gibi teknoloji ürünlerini tarafsız
-                        şekilde inceleyip artılarını ve eksilerini paylaştığım kişisel inceleme rehberidir.</p>
+                    <h1>Deneyim Log Nedir?</h1>
+                    <p>Masamın üstündeki teknolojiden günlük yaşamı kolaylaştıran pratik eşyalara kadar hayatıma giren
+                        her türlü ürünü bizzat deneyimleyip notlarımı paylaştığım kişisel inceleme sayfası.</p>
+
+                    <p>Bir ürünü almadan önce saatlerce araştırma yapan biri olarak, katalog verilerini tekrarlamak
+                        yerine gerçek kullanım tecrübesine odaklanıyorum. Uzun süreli kullanımda ortaya çıkan detayları,
+                        malzeme kalitesini ve günlük pratikteki performansını, tüm artıları ve
+                        eksileriyle buraya bırakıyorum.</p>
 
                     <h2 id="nasil-puanliyorum">Nasıl Puanlıyorum?</h2>
                     <p>Her ürünü en az birkaç hafta aktif olarak kullandıktan sonra şu üç ölçüte göre 5 üzerinden
@@ -54,6 +60,16 @@
                             özellikler.</li>
                         <li><strong>Fiyat / Performans:</strong> Ödenen ücrete göre sunduğu gerçek değer.</li>
                     </ul>
+
+                    <h2 id="inceleme-yapisi">İnceleme Yapısı Nasıl?</h2>
+                    <p>Kartların üzerine tıklayarak açtığınız her inceleme detayında şu bölümler yer alır:</p>
+                    <ul class="info-list">
+                        <li><strong>Temel Bilgiler:</strong> Ürünün fotoğrafı, kategorisi, inceleme tarihindeki fiyatı ve
+                            5 üzerinden genel puanı.</li>
+                        <li><strong>Artılar &amp; Eksiler:</strong> Günlük kullanımda öne çıkan güçlü yönler ve dikkat
+                            edilmesi gereken zayıf noktalar.</li>
+                        <li><strong>İnceleme Notum:</strong> Uzun kullanım sonunda edindiğim kişisel özet ve son karar.</li>
+                    </ul>
                 </section>
 
                 <section id="one-cikanlar" class="content-box">
@@ -64,7 +80,7 @@
             </section>
         </main>
         <footer class="footer">
-            <p>&copy; 2026 Tekno Çark · CEN303 Final Projesi</p>
+            <p>&copy; 2026 Deneyim Log · CEN303 Final Projesi</p>
         </footer>
     </div>
 
@@ -86,6 +102,10 @@
                     <h3>Eksiler</h3>
                     <ul id="modal-cons" class="cons-list"></ul>
                 </div>
+            </div>
+            <div id="modal-note-box" class="modal-note-box">
+                <h3>İnceleme Notum</h3>
+                <p id="modal-note" class="modal-note"></p>
             </div>
         </div>
     </div>

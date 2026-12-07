@@ -84,6 +84,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const modalSummary = document.getElementById("modal-summary");
     const modalPros = document.getElementById("modal-pros");
     const modalCons = document.getElementById("modal-cons");
+    const modalNoteBox = document.getElementById("modal-note-box");
+    const modalNote = document.getElementById("modal-note");
 
     const openReviewModal = (item) => {
         if (!modal) return;
@@ -106,6 +108,12 @@ document.addEventListener("DOMContentLoaded", () => {
             li.textContent = con;
             modalCons.appendChild(li);
         });
+
+        if (modalNoteBox && modalNote) {
+            const noteText = item.reviewNote ? item.reviewNote.trim() : "";
+            modalNote.textContent = noteText;
+            modalNoteBox.classList.toggle("is-hidden", !noteText);
+        }
 
         modal.classList.add("is-open");
     };
@@ -285,4 +293,124 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     loadAllReviews();
+
+    // İletişim Formu (iletisim.html)
+    const contactForm = document.getElementById("contact-form");
+    const suggestionsList = document.getElementById("suggestions-list");
+
+    const getSuggestions = () => {
+        try {
+            return JSON.parse(localStorage.getItem("messages")) || [];
+        } catch {
+            return [];
+        }
+    };
+
+    const renderSuggestions = () => {
+        if (!suggestionsList) return;
+        const suggestions = getSuggestions();
+        suggestionsList.textContent = "";
+
+        if (suggestions.length === 0) {
+            const emptyMsg = document.createElement("p");
+            emptyMsg.className = "status-message";
+            emptyMsg.textContent = "Henüz gönderilmiş bir mesaj yok.";
+            suggestionsList.appendChild(emptyMsg);
+            return;
+        }
+
+        suggestions.forEach((item) => {
+            const box = document.createElement("article");
+            box.className = "suggestion-item";
+
+            const title = document.createElement("h3");
+            title.textContent = item.subject;
+
+            const meta = document.createElement("p");
+            meta.className = "card-meta";
+            meta.textContent = `Gönderen: ${item.name} · ${item.date}`;
+
+            const msg = document.createElement("p");
+            msg.textContent = item.message;
+
+            box.append(title, meta, msg);
+            suggestionsList.appendChild(box);
+        });
+    };
+
+    if (contactForm) {
+        renderSuggestions();
+
+        contactForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const nameInput = document.getElementById("name");
+            const emailInput = document.getElementById("email");
+            const subjectInput = document.getElementById("subject");
+            const messageInput = document.getElementById("message");
+            const feedback = document.getElementById("form-feedback");
+
+            const errorName = document.getElementById("error-name");
+            const errorEmail = document.getElementById("error-email");
+            const errorSubject = document.getElementById("error-subject");
+            const errorMessage = document.getElementById("error-message");
+
+            // Önceki hataları temizle
+            [errorName, errorEmail, errorSubject, errorMessage].forEach((el) => {
+                if (el) el.textContent = "";
+            });
+            [nameInput, emailInput, subjectInput, messageInput].forEach((el) => {
+                if (el) el.classList.remove("input-error");
+            });
+            if (feedback) feedback.textContent = "";
+
+            let isValid = true;
+
+            const nameVal = nameInput.value.trim();
+            if (nameVal.length < 2) {
+                errorName.textContent = "Adınız en az 2 karakter olmalıdır.";
+                nameInput.classList.add("input-error");
+                isValid = false;
+            }
+
+            const emailVal = emailInput.value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(emailVal)) {
+                errorEmail.textContent = "Geçerli bir e-posta adresi girin.";
+                emailInput.classList.add("input-error");
+                isValid = false;
+            }
+
+            const subjectVal = subjectInput.value.trim();
+            if (subjectVal.length < 3) {
+                errorSubject.textContent = "Konu en az 3 karakter olmalıdır.";
+                subjectInput.classList.add("input-error");
+                isValid = false;
+            }
+
+            const messageVal = messageInput.value.trim();
+            if (messageVal.length < 10) {
+                errorMessage.textContent = "Mesajınız en az 10 karakter olmalıdır.";
+                messageInput.classList.add("input-error");
+                isValid = false;
+            }
+
+            if (!isValid) return;
+
+            const newMessage = {
+                name: nameVal,
+                email: emailVal,
+                subject: subjectVal,
+                message: messageVal,
+                date: new Date().toLocaleDateString("tr-TR")
+            };
+
+            const messages = [newMessage, ...getSuggestions()];
+            localStorage.setItem("messages", JSON.stringify(messages));
+
+            feedback.textContent = "Teşekkürler! Mesajınız başarıyla alındı.";
+            contactForm.reset();
+            renderSuggestions();
+        });
+    }
 });

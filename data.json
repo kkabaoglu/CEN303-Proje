@@ -20,7 +20,8 @@
       "Kablo biraz ince yapılı",
       "Kablo iki parçalı yapıştırılmış zamanla açılabiliyor"
     ],
-    "featured": true
+    "featured": true,
+    "reviewNote": "Günlük müzik ve toplantı kullanımı için fiyatına göre oldukça dengeli bir kulaklık. Kablosuna dikkatli davranıldığı sürece uzun süre iş görüyor. 6 yıl oldu alalı sorun çıkarmadı. "
   },
   {
     "id": 2,
@@ -44,7 +45,8 @@
       "Hall effect joysticklere sahip değil",
       "Sunduğu özelliklere göre pahalı"
     ],
-    "featured": true
+    "featured": true,
+    "reviewNote": "PC oyunları için en rahat kontrolcülerden biri. Pilli olması ilk başta eksi gibi görünse de şarjlı pil ile kullanıldığında hiç sorun çıkarmıyor. Joystick kauçuğuna dikkat edin tırnak darbeleriyle yırtılabiliyor. Alalı 3 yıl oldu kauçuğun yırtılması dışında bir sorun olmadı."
   },
   {
     "id": 3,
@@ -64,7 +66,8 @@
       "Tek renk (yeşil veya beyaz) aydınlatma, RGB yok",
       "Örgüsüz düz kablo ve görece ağır gövde"
     ],
-    "featured": true
+    "featured": true,
+    "reviewNote": "Büyük eli olanlar için bu fiyat bandında bulması zor bir rahatlık sunuyor. Sade, karmaşadan uzak bir mouse arayanlar için yeterli. 7 yıldır kullanıyorum bir tek sağ switch bozuldu onu da değiştirdim."
   },
   {
     "id": 4,
@@ -85,6 +88,7 @@
       "Plastik gövde üzerinde parmak izi kalabiliyor",
       "Yalnızca 2.5 inç SATA disklerle uyumlu"
     ],
-    "featured": false
+    "featured": false,
+    "reviewNote": "Eski laptoptan çıkan SSD'yi değerlendirmek için aldım, saniyeler içinde takıp kullanmaya başladım. Aktarım hızı gayet tatmin edici. 2 yıldır kullanıyorum sorun çıkarmadı."
   }
 ]
