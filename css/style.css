@@ -5,19 +5,21 @@
     /* Kartlar, nav ve aside kutularının arka planı */
     --surface-alt: #ebebeb;
     /* İkincil alanlar ve buton hover arka planı */
-    --text: #171717;
+    --text: #333333;
     /* Ana yazı rengi */
-    --text-muted: #525252;
+    --text-muted: #5c5c5c;
     /* İkincil/soluk yazı ve pasif menü link rengi */
-    --primary: #404040;
-    /* Ana vurgu rengi (aktif menü, ana butonlar) */
-    --primary-hover: #262626;
+    --primary: #e5e5e5;
+    /* Ana vurgu rengi (aktif menü, butonlar - yumuşak açık gri) */
+    --primary-hover: #d4d4d4;
     /* Ana butonların üzerine gelinceki rengi */
+    --primary-text: #333333;
+    /* Ana vurgu üzerindeki yazı rengi */
     --border: #d4d4d4;
     /* Kutu ve bölüm ayırıcı çizgi rengi */
     --header-bg: #ffffff;
     /* Header ve footer arka plan rengi */
-    --header-text: #171717;
+    --header-text: #333333;
     /* Header ve footer yazı rengi */
     --danger: #dc2626;
     /* Form hata mesajları rengi */
@@ -36,19 +38,21 @@ body.dark-mode {
     /* Karanlık mod kart, nav ve aside arka planı */
     --surface-alt: #1c1c21;
     /* Karanlık mod ikincil alan ve hover arka planı */
-    --text: #fafafa;
+    --text: #c9c9cf;
     /* Karanlık mod ana yazı rengi */
-    --text-muted: #a1a1aa;
+    --text-muted: #9898a2;
     /* Karanlık mod ikincil yazı rengi */
-    --primary: #f4f4f5;
-    /* Karanlık mod ana vurgu rengi */
-    --primary-hover: #ffffff;
+    --primary: #27272a;
+    /* Karanlık mod ana vurgu rengi (yumuşak koyu gri) */
+    --primary-hover: #3f3f46;
     /* Karanlık mod ana buton hover rengi */
+    --primary-text: #c9c9cf;
+    /* Karanlık mod vurgu üzerindeki yazı rengi */
     --border: #27272a;
     /* Karanlık mod keskin ayırıcı çizgi rengi */
     --header-bg: #0d0d10;
     /* Karanlık mod header ve footer arka planı */
-    --header-text: #fafafa;
+    --header-text: #c9c9cf;
     /* Karanlık mod header ve footer yazı rengi */
     --pattern: rgba(255, 255, 255, 0.045);
     /* Karanlık mod arka plan çapraz çizgi deseni rengi */
@@ -166,19 +170,33 @@ body {
 
 .nav-link.active {
     background-color: var(--primary);
-    color: var(--surface);
+    color: var(--primary-text);
 }
 
 .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     background-color: transparent;
     border: 1px solid var(--border);
     color: var(--text);
-    padding: 0.4rem 0.75rem;
+    padding: 0.45rem 0.7rem;
     border-radius: 6px;
     cursor: pointer;
     font-size: 0.95rem;
-    filter: grayscale(100%);
     transition: background-color 0.2s ease;
+}
+
+.icon-moon {
+    display: none;
+}
+
+body.dark-mode .icon-sun {
+    display: none;
+}
+
+body.dark-mode .icon-moon {
+    display: block;
 }
 
 .icon-btn:hover,
@@ -312,9 +330,9 @@ body {
 .btn {
     display: inline-block;
     background-color: var(--primary);
-    color: var(--surface);
+    color: var(--primary-text);
     text-decoration: none;
-    border: none;
+    border: 1px solid var(--border);
     cursor: pointer;
     font-size: 0.95rem;
     padding: 0.6rem 1.15rem;
@@ -395,8 +413,8 @@ body {
 
 .btn-secondary.is-saved {
     background-color: var(--primary);
-    color: var(--surface);
-    border-color: var(--primary);
+    color: var(--primary-text);
+    border-color: var(--border);
 }
 
 .status-message {
@@ -455,7 +473,8 @@ body {
 
 .filter-btn.active {
     background-color: var(--primary);
-    color: var(--surface);
+    color: var(--primary-text);
+    border-color: var(--border);
 }
 
 /* İletişim Formu & Öneriler */
