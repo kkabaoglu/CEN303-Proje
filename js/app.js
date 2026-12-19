@@ -154,7 +154,7 @@ document.addEventListener("DOMContentLoaded", () => {
         saveBtn.type = "button";
         saveBtn.className = "btn-secondary";
         const updateSaveBtn = (isSaved) => {
-            saveBtn.textContent = isSaved ? "★ Kaydedildi" : "☆ Kaydet";
+            saveBtn.textContent = isSaved ? "Kaydedildi" : "Kaydet";
             saveBtn.classList.toggle("is-saved", isSaved);
         };
         updateSaveBtn(getFavorites().includes(item.id));
@@ -254,7 +254,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 btn.type = "button";
                 btn.className = cat === activeCategory ? "filter-btn active" : "filter-btn";
                 btn.dataset.category = cat;
-                btn.textContent = cat === "Kaydettiklerim" ? "★ Kaydettiklerim" : cat;
+                btn.textContent = cat;
                 categoryFilters.appendChild(btn);
             });
         };

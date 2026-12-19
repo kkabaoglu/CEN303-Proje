@@ -23,6 +23,10 @@
     /* Form hata mesajları rengi */
     --success: #16a34a;
     /* Form başarı mesajı rengi */
+    --pattern: rgba(0, 0, 0, 0.05);
+    /* Arka plan çapraz çizgi deseni rengi */
+    --card-glow: rgba(0, 0, 0, 0.16);
+    /* Kart üzerine gelince alt gölge/glow rengi */
 }
 
 body.dark-mode {
@@ -46,13 +50,17 @@ body.dark-mode {
     /* Karanlık mod header ve footer arka planı */
     --header-text: #fafafa;
     /* Karanlık mod header ve footer yazı rengi */
+    --pattern: rgba(255, 255, 255, 0.045);
+    /* Karanlık mod arka plan çapraz çizgi deseni rengi */
+    --card-glow: rgba(255, 255, 255, 0.14);
+    /* Karanlık mod kart alt glow rengi */
 }
 
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: system-ui, sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
 }
 
 .logo {
@@ -184,6 +192,13 @@ body {
     overflow-x: hidden;
     grid-area: main;
     background-color: var(--bg);
+    background-image: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 14px,
+        var(--pattern) 14px,
+        var(--pattern) 15px
+    );
     display: grid;
     grid-template-columns: 1fr;
 }
@@ -258,7 +273,7 @@ body {
 }
 
 .section {
-    background-color: var(--bg);
+    background-color: transparent;
     padding: 1.5rem;
     display: flex;
     flex-direction: column;
@@ -271,6 +286,13 @@ body {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.85rem;
+}
+
+.intro-box {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem 1.75rem;
 }
 
 .content-box p {
@@ -324,11 +346,13 @@ body {
     justify-content: space-between;
     gap: 0.75rem;
     cursor: pointer;
-    transition: transform 0.2s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .card:hover {
-    transform: translateY(-2px);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px -6px var(--card-glow);
+    border-color: var(--text-muted);
 }
 
 .card-img {
@@ -513,6 +537,8 @@ body {
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 
 /* İnceleme Detay Penceresi (Modal) */
