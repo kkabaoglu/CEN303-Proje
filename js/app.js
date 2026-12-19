@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Kaydedilmiş temayı uygula
     const applyTheme = (isDark) => {
+        document.documentElement.classList.toggle("dark-mode", isDark);
         document.body.classList.toggle("dark-mode", isDark);
         if (siteLogo) {
             siteLogo.src = isDark ? "img/logo-dark.png" : "img/logo.png";

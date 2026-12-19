@@ -111,5 +111,49 @@
     ],
     "featured": false,
     "reviewNote": "Küçük eller için daha ergonomik bir mouse. 5 yıldır kullanıyorum, fotoğrafta gördüğünüz gibi plastik soyulması oldu ama işlevselliğine bir etkisi olmadı. Sağ butonun plastiği içten bir yere bağlı orası kırıldı ama çalışmaya devam ediyor fakat o buton sallanmaya başladı. Onun dışında bir sorun yaşamadım. Fiyatta belirttiğim ürün rival 3 gen 2 modeli çoğunlukla aynı özelliklere sahip. Bu ürün artık bulunmuyor, gen 2 modelini alabilirsiniz."
+  },
+  {
+    "id": 6,
+    "title": "Bosch 42 Parça Precision Tornavida Seti",
+    "category": "Tamir",
+    "rating": 4.8,
+    "price": "810 TL",
+    "date": "2026-12-19",
+    "image": "img/boschprecision42.jpeg",
+    "summary": "Elektronik cihazlar ve küçük vidalar için 42 parçalık geniş uç çeşitliliğine sahip bir tamir seti.",
+    "pros": [
+      "Laptop, telefon ve konsol tamiri için zengin uç (Torx, yıldız, düz vb.) içeriği",
+      "Şeffaf kapaklı ve mandallı sağlam saklama kutusu",
+      "El yormayan ergonomik tornavida tutacağı",
+      "Fiyatına göre çok iyi"
+    ],
+    "cons": [
+      "Büyük tornavidanın yapısı küçüğü kadar kaliteli değil"
+    ],
+    "featured": false,
+    "reviewNote": "Masaüstü ekipmanların veya kolların içini açıp temizlemek gerektiğinde çok iş görüyor. Xbox kontrolcüsünün içini açmak için almıştım. Xbox kontrolcülerinin Torx T8 Security adında özel bir vida tipi var normal setlerde zor bulunuyor ama buna eklenmiş. 4 ay oldu alalı pek kullanmadım fakat kaliteli olduğu anlaşılıyor uzun süre gideceğini tahmin ediyorum."
+  },
+  {
+    "id": 7,
+    "title": "Lenovo Legion 16\" Gaming Backpack GB700",
+    "category": "Aksesuar",
+    "rating": 4.7,
+    "price": "2.399 TL",
+    "date": "2026-12-19",
+    "image": "img/lenovogamingbackpack.jpeg",
+    "summary": "16 inçe kadar laptoplar için korumalı bölmesi, su tutmayan dış yüzeyi ve Fidlock manyetik tokasıyla günlük taşıma için şık bir sırt çantası.",
+    "pros": [
+      "Yüksek korumalı laptop bölgesi",
+      "Laptop, tablet, şarj adaptörü, kulaklık, fare ve pasaport için ayrılmış bölmeler",
+      "Suya dayanıklı dış kumaş",
+      "Fermuarları suya karşı koruyucu katman ile kapatılmış"
+    ],
+    "cons": [
+      "Boşken bile yapısı sert olduğu için biraz hacimli duruyor",
+      "Fiyatı standart sırt çantalarına göre yüksek",
+      "Biraz ağır"
+    ],
+    "featured": false,
+    "reviewNote": "Okula veya dışarıya laptop götürürken koruması güven veriyor. Laptop bölmesinde köşelere plastik koruyucu yapı konulmuş laptopun etrafını sararak darbelere karşı koruyor. Yan ceplerine şemsiye ve suluk rahat sığıyor. Ön manyetik tokayı kullanarak yatay şekilde taşınabiliyor. Suya çok dayanıklı bir yapıya sahip. 1 yıldır kullanıyorum fermuarının büyük tutacağı ben koşarken düşüp kayboldu. Onun haricinde bir sıkıntı yaratmadı."
   }
 ]

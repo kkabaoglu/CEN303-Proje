@@ -32,6 +32,10 @@
     /* Kart üzerine gelince alt gölge/glow rengi */
 }
 
+html.dark-mode {
+    color-scheme: dark;
+}
+
 body.dark-mode {
     color-scheme: dark;
     --bg: #09090b;
