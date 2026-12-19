@@ -46,7 +46,7 @@
       "Sunduğu özelliklere göre pahalı"
     ],
     "featured": true,
-    "reviewNote": "PC oyunları için en rahat kontrolcülerden biri. Pilli olması ilk başta eksi gibi görünse de şarjlı pil ile kullanıldığında hiç sorun çıkarmıyor. Joystick kauçuğuna dikkat edin tırnak darbeleriyle yırtılabiliyor. Alalı 3 yıl oldu kauçuğun yırtılması dışında bir sorun olmadı."
+    "reviewNote": "PC oyunları için en rahat kontrolcülerden biri. Pilli olması ilk başta eksi gibi görünse de şarjlı pil ile kullanma imkanı sunuyor ayrıca şarjlı yapacak bir xbox aksesuarına sahip ayrı bir şekilde satılıyor. Joystick kauçuğuna dikkat edin tırnak darbeleriyle yırtılabiliyor. Alalı 3 yıl oldu kauçuğun yırtılması dışında bir sorun olmadı. İnternette joystick çubuğu satılıyor aynı kalitede olmasa da onunla değiştirdim."
   },
   {
     "id": 3,
@@ -82,13 +82,34 @@
       "Çok kolay montaj",
       "USB 3.0 ile yüksek aktarım hızı",
       "Kutusundan bağlantı kablosunun çıkması",
-      "Diskleri tutan yumuşak pedler"
+      "Diski tutan yumuşak pedler"
     ],
     "cons": [
       "Plastik gövde üzerinde parmak izi kalabiliyor",
       "Yalnızca 2.5 inç SATA disklerle uyumlu"
     ],
     "featured": false,
-    "reviewNote": "Eski laptoptan çıkan SSD'yi değerlendirmek için aldım, saniyeler içinde takıp kullanmaya başladım. Aktarım hızı gayet tatmin edici. 2 yıldır kullanıyorum sorun çıkarmadı."
+    "reviewNote": "Eski kasamdaki SSD'yi değerlendirmek için aldım, saniyeler içinde takıp kullanmaya başladım. Aktarım hızı gayet tatmin edici. 2 yıldır kullanıyorum sorun çıkarmadı."
+  },
+  {
+    "id": 5,
+    "title": "Steelseries Rival 3 Mouse",
+    "category": "Mouse",
+    "rating": 4.5,
+    "price": "1.299 TL",
+    "date": "2026-12-11",
+    "image": "img/steelseriesrival3.jpeg",
+    "summary": "Uygun fiyatlı, sağ sol el ergonomisine sahip, oyun ve günlük kullanım için sade bir kablolu mouse.",
+    "pros": [
+      "Steelseries yazılımı diğer markalara göre modern ve özelleştirilebilir yapıya sahip",
+      "3 programlanabilir tuş ve RGB aydınlatma",
+      "Kaliteli kaygan skatezler"
+    ],
+    "cons": [
+      "Plastik soyulabilir, dikkatli kullanılmalı",
+      "Kablo mouseye göre biraz kalitesiz"
+    ],
+    "featured": false,
+    "reviewNote": "Küçük eller için daha ergonomik bir mouse. 5 yıldır kullanıyorum, fotoğrafta gördüğünüz gibi plastik soyulması oldu ama işlevselliğine bir etkisi olmadı. Sağ butonun plastiği içten bir yere bağlı orası kırıldı ama çalışmaya devam ediyor fakat o buton sallanmaya başladı. Onun dışında bir sorun yaşamadım. Fiyatta belirttiğim ürün rival 3 gen 2 modeli çoğunlukla aynı özelliklere sahip. Bu ürün artık bulunmuyor, gen 2 modelini alabilirsiniz."
   }
 ]
