@@ -2,15 +2,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const menuToggle = document.getElementById("menu-toggle");
     const navLinks = document.getElementById("nav-links");
     const themeToggle = document.getElementById("theme-toggle");
-    const siteLogo = document.getElementById("site-logo");
 
     // Kaydedilmiş temayı uygula
     const applyTheme = (isDark) => {
         document.documentElement.classList.toggle("dark-mode", isDark);
         document.body.classList.toggle("dark-mode", isDark);
-        if (siteLogo) {
-            siteLogo.src = isDark ? "img/logo-dark.png" : "img/logo.png";
-        }
     };
 
     const savedTheme = localStorage.getItem("theme");
@@ -123,6 +119,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 modal.classList.remove("is-open");
             }
         });
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && modal.classList.contains("is-open")) {
+                modal.classList.remove("is-open");
+            }
+        });
     }
 
     // Kart oluşturma (createElement + textContent)
@@ -162,7 +163,15 @@ document.addEventListener("DOMContentLoaded", () => {
             updateSaveBtn(isNowSaved);
         });
 
+        card.tabIndex = 0;
         card.addEventListener("click", () => openReviewModal(item));
+        card.addEventListener("keydown", (e) => {
+            if (e.target !== card) return;
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                openReviewModal(item);
+            }
+        });
 
         actions.append(saveBtn);
         card.append(img, title, meta, summary, actions);
