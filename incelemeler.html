@@ -8,7 +8,8 @@
     <link rel="icon" type="image/png" href="img/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -20,11 +21,15 @@
                 <span>Deneyim Log</span>
             </a>
             <button id="theme-toggle" class="icon-btn" type="button" aria-label="Tema değiştir">
-                <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <circle cx="12" cy="12" r="4"></circle>
-                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    <path
+                        d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+                    </path>
                 </svg>
-                <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
                 </svg>
             </button>
@@ -52,7 +57,25 @@
             <section class="section">
                 <div class="toolbar">
                     <h1>Tüm İncelemeler</h1>
-                    <input id="search-input" class="search-input" type="search" placeholder="Ürün veya özellik ara..." aria-label="Ürün ara">
+                    <div class="toolbar-controls">
+                        <input id="search-input" class="search-input" type="search"
+                            placeholder="Ürün veya özellik ara..." aria-label="Ürün ara">
+                        <div id="sort-dropdown" class="custom-select">
+                            <button id="sort-toggle" class="sort-btn" type="button" aria-expanded="false">
+                                <span id="sort-label">Varsayılan Sıralama</span>
+                                <span class="sort-arrow" aria-hidden="true">▾</span>
+                            </button>
+                            <ul id="sort-menu" class="sort-menu" role="listbox">
+                                <li><button type="button" class="sort-option active" data-value="default">Varsayılan Sıralama</button></li>
+                                <li><button type="button" class="sort-option" data-value="rating-desc">Puan: Yüksekten Düşüğe</button></li>
+                                <li><button type="button" class="sort-option" data-value="rating-asc">Puan: Düşükten Yükseğe</button></li>
+                                <li><button type="button" class="sort-option" data-value="date-desc">Tarih: Yeniden Eskiye</button></li>
+                                <li><button type="button" class="sort-option" data-value="date-asc">Tarih: Eskiden Yeniye</button></li>
+                                <li><button type="button" class="sort-option" data-value="price-asc">Fiyat: Artan</button></li>
+                                <li><button type="button" class="sort-option" data-value="price-desc">Fiyat: Azalan</button></li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
 
                 <p id="reviews-status" class="status-message">İncelemeler yükleniyor...</p>

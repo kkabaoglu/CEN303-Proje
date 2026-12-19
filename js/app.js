@@ -198,6 +198,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const reviewsGrid = document.getElementById("reviews-grid");
     const reviewsStatus = document.getElementById("reviews-status");
     const searchInput = document.getElementById("search-input");
+    const sortDropdown = document.getElementById("sort-dropdown");
+    const sortToggle = document.getElementById("sort-toggle");
+    const sortLabel = document.getElementById("sort-label");
+    const sortMenu = document.getElementById("sort-menu");
     const categoryFilters = document.getElementById("category-filters");
 
     const loadAllReviews = async () => {
@@ -205,6 +209,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         let allReviews = [];
         let activeCategory = "Hepsi";
+        let activeSort = "default";
 
         const renderFilteredReviews = () => {
             const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
@@ -225,6 +230,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 return matchesCategory && matchesQuery;
             });
+
+            const parsePrice = (priceStr) => Number(String(priceStr).replace(/[^\d]/g, "")) || 0;
+
+            if (activeSort === "rating-desc") {
+                filtered.sort((a, b) => b.rating - a.rating);
+            } else if (activeSort === "rating-asc") {
+                filtered.sort((a, b) => a.rating - b.rating);
+            } else if (activeSort === "date-desc") {
+                filtered.sort((a, b) => new Date(b.date) - new Date(a.date));
+            } else if (activeSort === "date-asc") {
+                filtered.sort((a, b) => new Date(a.date) - new Date(b.date));
+            } else if (activeSort === "price-asc") {
+                filtered.sort((a, b) => parsePrice(a.price) - parsePrice(b.price));
+            } else if (activeSort === "price-desc") {
+                filtered.sort((a, b) => parsePrice(b.price) - parsePrice(a.price));
+            }
 
             reviewsGrid.textContent = "";
 
@@ -272,6 +293,35 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (searchInput) {
             searchInput.addEventListener("input", renderFilteredReviews);
+        }
+
+        if (sortDropdown && sortToggle && sortMenu && sortLabel) {
+            sortToggle.addEventListener("click", () => {
+                const isOpen = sortMenu.classList.toggle("is-open");
+                sortToggle.setAttribute("aria-expanded", String(isOpen));
+            });
+
+            sortMenu.addEventListener("click", (e) => {
+                const option = e.target.closest(".sort-option");
+                if (!option) return;
+
+                sortMenu.querySelectorAll(".sort-option").forEach((o) => {
+                    o.classList.remove("active");
+                });
+                option.classList.add("active");
+                activeSort = option.dataset.value;
+                sortLabel.textContent = option.textContent;
+                sortMenu.classList.remove("is-open");
+                sortToggle.setAttribute("aria-expanded", "false");
+                renderFilteredReviews();
+            });
+
+            document.addEventListener("click", (e) => {
+                if (!sortDropdown.contains(e.target)) {
+                    sortMenu.classList.remove("is-open");
+                    sortToggle.setAttribute("aria-expanded", "false");
+                }
+            });
         }
 
         if (categoryFilters) {

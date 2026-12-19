@@ -1,4 +1,5 @@
 :root {
+    color-scheme: light;
     --bg: #f5f5f5;
     /* Sayfanın genel arka plan rengi */
     --surface: #ffffff;
@@ -32,6 +33,7 @@
 }
 
 body.dark-mode {
+    color-scheme: dark;
     --bg: #09090b;
     /* Karanlık mod derin siyah arka plan */
     --surface: #111114;
@@ -431,18 +433,103 @@ body.dark-mode .icon-moon {
     gap: 1rem;
 }
 
-.search-input {
+.toolbar-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.search-input,
+.sort-btn {
+    font-family: inherit;
     padding: 0.55rem 0.9rem;
     border: 1px solid var(--border);
     border-radius: 6px;
     background-color: var(--surface);
     color: var(--text);
-    min-width: 240px;
     font-size: 0.95rem;
+    line-height: 1.4;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-.search-input:focus {
-    outline: 2px solid var(--primary);
+.search-input {
+    min-width: 240px;
+}
+
+.search-input:focus,
+.sort-btn:focus-visible {
+    outline: 2px solid var(--border);
+}
+
+.custom-select {
+    position: relative;
+}
+
+.sort-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-width: 210px;
+    cursor: pointer;
+}
+
+.sort-btn:hover {
+    background-color: var(--surface-alt);
+}
+
+.sort-arrow {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.sort-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 0.35rem);
+    right: 0;
+    min-width: 100%;
+    list-style: none;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.35rem;
+    z-index: 50;
+}
+
+.sort-menu.is-open {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.sort-option {
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+    font-size: 0.9rem;
+    padding: 0.45rem 0.75rem;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sort-option:hover,
+.sort-option:focus-visible {
+    background-color: var(--surface-alt);
+    color: var(--text);
+    outline: none;
+}
+
+.sort-option.active {
+    background-color: var(--primary);
+    color: var(--primary-text);
+    font-weight: 600;
 }
 
 .filter-group {
