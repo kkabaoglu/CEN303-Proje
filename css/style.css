@@ -475,6 +475,11 @@ body.dark-mode .icon-moon {
     min-width: 240px;
 }
 
+.search-input::-webkit-search-cancel-button {
+    filter: grayscale(100%);
+    cursor: pointer;
+}
+
 .search-input:focus,
 .sort-btn:focus-visible {
     outline: 2px solid var(--border);

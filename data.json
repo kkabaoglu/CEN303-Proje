@@ -6,7 +6,7 @@
     "rating": 4.4,
     "price": "1.999 TL",
     "date": "2026-12-06",
-    "image": "img/cx80s.jpeg",
+    "image": "img/urunler/cx80s.jpeg",
     "summary": "Dengeli ve net ses karakteriyle günlük müzik dinleme ve görüşmeler için hafif bir kablolu kulaklık.",
     "pros": [
       "Temiz ve dengeli Sennheiser ses profili",
@@ -30,17 +30,17 @@
     "rating": 4.7,
     "price": "3.479 TL",
     "date": "2026-12-06",
-    "image": "img/xboxcontroller.jpeg",
+    "image": "img/urunler/xboxcontroller.jpeg",
     "summary": "Windows ve Xbox ile tam uyumlu çalışan, ergonomik tutuşu ve dokulu tetik tuşlarıyla PC oyuncuları için çok rahat bir kontrolcü.",
     "pros": [
       "Ele çok iyi oturan ergonomi ve kaymaz dokulu yüzey",
       "Windows 10/11 ile ek sürücü gerektirmeden anında uyum",
-      "Bluetooth ve USB-C ile esnek bağlantı",
+      "Bluetooth ve USB-C ile bağlantı",
       "Tetik tuşlarında titreşim özelliği",
       "Plastiği kaliteli"
     ],
     "cons": [
-      "Dahili şarjlı batarya yerine kalem pil (AA) ile geliyor",
+      "Dahili şarjlı batarya yerine kalem pil ile geliyor",
       "Kutu içinden USB-C kablo çıkmıyor",
       "Hall effect joysticklere sahip değil",
       "Sunduğu özelliklere göre pahalı"
@@ -55,7 +55,7 @@
     "rating": 4.3,
     "price": "1.119 TL",
     "date": "2026-12-06",
-    "image": "img/razerdeathadder.jpeg",
+    "image": "img/urunler/razerdeathadder.jpeg",
     "summary": "Bütçe dostu fiyatıyla büyük el ergonomisi sunan, günlük kullanım ve oyunlar için sade bir kablolu mouse.",
     "pros": [
       "Büyük ve orta boy ellere çok rahat oturan klasik ergonomi",
@@ -76,7 +76,7 @@
     "rating": 4.7,
     "price": "775 TL",
     "date": "2026-12-06",
-    "image": "img/ugreensatausb.jpeg",
+    "image": "img/urunler/ugreensatausb.jpeg",
     "summary": "Eski 2.5 inç SSD veya HDD diskleri vidasız şekilde takıp hızlı USB 3.0 harici diske dönüştüren pratik bir kutu.",
     "pros": [
       "Çok kolay montaj",
@@ -89,7 +89,7 @@
       "Yalnızca 2.5 inç SATA disklerle uyumlu"
     ],
     "featured": false,
-    "reviewNote": "Eski kasamdaki SSD'yi değerlendirmek için aldım, saniyeler içinde takıp kullanmaya başladım. Aktarım hızı gayet tatmin edici. 2 yıldır kullanıyorum sorun çıkarmadı."
+    "reviewNote": "Eski kasamdaki SSD'yi değerlendirmek için aldım, hemen takıp kullanmaya başladım herhangi bir kuruluma gerek yoktu. Aktarım hızı gayet tatmin edici. 2 yıldır kullanıyorum sorun çıkarmadı."
   },
   {
     "id": 5,
@@ -98,7 +98,7 @@
     "rating": 4.5,
     "price": "1.299 TL",
     "date": "2026-12-11",
-    "image": "img/steelseriesrival3.jpeg",
+    "image": "img/urunler/steelseriesrival3.jpeg",
     "summary": "Uygun fiyatlı, sağ sol el ergonomisine sahip, oyun ve günlük kullanım için sade bir kablolu mouse.",
     "pros": [
       "Steelseries yazılımı diğer markalara göre modern ve özelleştirilebilir yapıya sahip",
@@ -119,7 +119,7 @@
     "rating": 4.8,
     "price": "810 TL",
     "date": "2026-12-19",
-    "image": "img/boschprecision42.jpeg",
+    "image": "img/urunler/boschprecision42.jpeg",
     "summary": "Elektronik cihazlar ve küçük vidalar için 42 parçalık geniş uç çeşitliliğine sahip bir tamir seti.",
     "pros": [
       "Laptop, telefon ve konsol tamiri için zengin uç (Torx, yıldız, düz vb.) içeriği",
@@ -131,7 +131,7 @@
       "Büyük tornavidanın yapısı küçüğü kadar kaliteli değil"
     ],
     "featured": false,
-    "reviewNote": "Masaüstü ekipmanların veya kolların içini açıp temizlemek gerektiğinde çok iş görüyor. Xbox kontrolcüsünün içini açmak için almıştım. Xbox kontrolcülerinin Torx T8 Security adında özel bir vida tipi var normal setlerde zor bulunuyor ama buna eklenmiş. 4 ay oldu alalı pek kullanmadım fakat kaliteli olduğu anlaşılıyor uzun süre gideceğini tahmin ediyorum."
+    "reviewNote": "Masaüstü ekipmanların veya kolların içini açıp temizlemek gerektiğinde çok iş görüyor. Xbox kontrolcüsünün içini açmak için almıştım. Xbox kontrolcülerinin Torx T8 Security adında özel bir vida tipi var normal setlerde zor bulunuyor ama buna eklenmiş. 4 ay oldu alalı pek kullanma fırsatım olmadı fakat kaliteli olduğu anlaşılıyor uzun süre gideceğini tahmin ediyorum."
   },
   {
     "id": 7,
@@ -140,7 +140,7 @@
     "rating": 4.7,
     "price": "2.399 TL",
     "date": "2026-12-19",
-    "image": "img/lenovogamingbackpack.jpeg",
+    "image": "img/urunler/lenovogamingbackpack.jpeg",
     "summary": "16 inçe kadar laptoplar için korumalı bölmesi, su tutmayan dış yüzeyi ve Fidlock manyetik tokasıyla günlük taşıma için şık bir sırt çantası.",
     "pros": [
       "Yüksek korumalı laptop bölgesi",
